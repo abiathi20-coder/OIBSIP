@@ -1,31 +1,32 @@
-                                                        NovaTech LandingPage
+                                     Wanderly - Travel Discovery Website
 
-Project Overview:
-
-NovaTech is a modern technology brand landing page developed using HTML5 and CSS3.
-
-Features:
-
-* Sticky navigation bar
-* Hero section with headline and call-to-action button
-* About section
-* Services section
-* Contact section
-* REsponsive mobile layout
-* Modern dark theme design
+About the Project:
+Wanderly is a travel discovery website designed to help users explore beautiful destinations and exciting travel experiences.
 
 Technologies Used:
+- HTML5
+- CSS3
+- Responsive Web Design
 
-* HTML5
-* CSS3
+Pages:
+- Home
+- About
+- Destinations
+- Experiences
+- Contact
 
-Project Structure:
+Features:
+- Attractive travel-themed design
+- Multiple web pages
+- Navigation menu
+- Destination cards
+- Contact form
+- Responsive layout
 
-* index.html
-* style.css
-* README.md
+How to Run:
+1. Download or clone the project.
+2. Open the project folder.
+3. Open index.html in a web browser.
 
-Internship:
-
-Oasis Infobyte - Web Development
-Level 1 - Task 1: Landing Page
+Project:
+Oasis Infobyte Internship - Web Development Level 1
