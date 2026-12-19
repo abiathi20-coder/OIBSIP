@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header class="header">
+            <div class="logo">°</div>
+            <h1>Temperature Converter</h1>
+            <p>Convert temperatures with ease and accuracy.</p>
+        </header>
+
+        <section class="converter-card">
+            <h2>Convert Temperature</h2>
+
+            <div class="input-group">
+                <label for="temperature">Enter Temperature</label>
+                <input
+                    type="number"
+                    id="temperature"
+                    placeholder="Enter a value"
+                    step="any"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="unit">Select Input Unit</label>
+                <select id="unit">
+                    <option value="C">Celsius (°C)</option>
+                    <option value="F">Fahrenheit (°F)</option>
+                    <option value="K">Kelvin (K)</option>
+                </select>
+            </div>
+
+            <button id="convertBtn" type="button">Convert Temperature</button>
+
+            <p id="error" class="error" role="alert" aria-live="polite"></p>
+
+            <div class="results" id="results" aria-live="polite">
+                <h3>Conversion Results</h3>
+
+                <div class="result-grid">
+                    <div class="result-box">
+                        <span>Celsius</span>
+                        <h2 id="celsius">-- °C</h2>
+                    </div>
+
+                    <div class="result-box">
+                        <span>Fahrenheit</span>
+                        <h2 id="fahrenheit">-- °F</h2>
+                    </div>
+
+                    <div class="result-box">
+                        <span>Kelvin</span>
+                        <h2 id="kelvin">-- K</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Temperature Converter | Oasis Infobyte Internship</p>
+            <p>Built with HTML, CSS & JavaScript</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
